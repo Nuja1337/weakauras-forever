@@ -6,6 +6,6 @@ Auras here are ported to ForeverAuras in the `_forever_` client. README.md has t
   the string. Then the user checks it in game.
 - Never write to ForeverAuras.lua while WoW is running.
 - When a port teaches something new, add it to LESSONS.md.
-- Anything the user reads follows `../reference/writing.md` (a private sibling repo).
+- Anything the user reads follows `../ledger/writing.md` (a private sibling repo).
 
 @LESSONS.md
